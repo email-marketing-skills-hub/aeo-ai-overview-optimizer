@@ -1,5 +1,7 @@
 # AEO & AI Overview Optimizer - Automations.app
 
+![AEO & AI Overview Optimizer: a source-backed answer card with a magnifier](assets/cover.png)
+
 **If these skills help, [give this repository a star ⭐](https://github.com/email-marketing-skills-hub/aeo-ai-overview-optimizer).**
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
