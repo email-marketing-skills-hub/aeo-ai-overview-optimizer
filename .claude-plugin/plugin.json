@@ -1,0 +1,33 @@
+{
+  "name": "automations-aeo-ai-overview-optimizer",
+  "displayName": "AEO & AI Overview Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "16 evidence-based AEO and Google AI Overview Agent Skills for diagnosing visibility, answer-first content, original proof, attribution, inclusion and preview controls, Search Console AI reporting, query groups, analytics and editorial experiments. Written guidance only; no built-in network client or telemetry.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/aeo-ai-overview-optimizer",
+  "license": "MIT",
+  "keywords": [
+    "aeo",
+    "ai-overviews",
+    "ai-overview-optimizer",
+    "answer-engine-optimization",
+    "ai-search",
+    "ai-mode",
+    "generative-ai-search",
+    "google-search-console",
+    "search-console",
+    "seo",
+    "geo",
+    "content-optimization",
+    "ai-visibility",
+    "search-analytics",
+    "agent-skills",
+    "claude-code",
+    "automations-app"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
