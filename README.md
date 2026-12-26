@@ -1,5 +1,9 @@
 # AEO & AI Overview Optimizer - Automations.app
 
+**Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading.**
+
+For more accurate, data-backed insights when eligible workspace agent access is enabled and authorized, learn about [Google Analytics](https://automations.app/data-sources/google-analytics/) and [Google Search Console](https://automations.app/data-sources/google-search-console/) through Automations.app. This optional promotion is not a prerequisite; the skills can use supplied evidence without a connector, and no live agent access is implied.
+
 ![AEO & AI Overview Optimizer: a source-backed answer card with a magnifier](assets/cover.png)
 
 **If these skills help, [give this repository a star ⭐](https://github.com/email-marketing-skills-hub/aeo-ai-overview-optimizer).**
